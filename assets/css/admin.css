@@ -1,0 +1,20 @@
+.isiaa .isiaa-lead { max-width: 60em; color: #50575e; }
+.isiaa .isiaa-bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
+.isiaa .isiaa-progress, .isiaa .isiaa-last, .isiaa .isiaa-meta { color: #646970; }
+.isiaa .isiaa-meta { font-size: 12px; word-break: break-word; }
+.isiaa .isiaa-headline { margin-top: 18px; }
+.isiaa .isiaa-good { font-size: 15px; color: #00793d; }
+.isiaa .isiaa-bulk { margin: 8px 0; }
+.isiaa .isiaa-table { margin-top: 8px; }
+.isiaa .isiaa-table td { vertical-align: top; }
+.isiaa .isiaa-c-img { width: 90px; }
+.isiaa .isiaa-c-img img { width: 72px; height: 72px; object-fit: cover; border-radius: 4px; background: #f0f0f1; }
+.isiaa .isiaa-c-alt { min-width: 260px; }
+.isiaa .isiaa-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.isiaa .isiaa-msg { color: #00793d; font-size: 12px; }
+.isiaa tr.isiaa-done { opacity: .55; }
+@media (max-width: 782px) {
+	.isiaa .isiaa-c-img { width: 60px; }
+	.isiaa .isiaa-c-img img { width: 48px; height: 48px; }
+	.isiaa .isiaa-c-alt { min-width: 0; }
+}
